@@ -4,7 +4,7 @@ A Windows resource manager built for high-throughput AI-assisted development: CP
 
 ## The problem
 
-Running multiple AI coding sessions, a browser with dozens of tabs, and background build/index processes at once turns a normal desktop into a resource-contention problem that generic Windows power settings don't solve. The wrong profile for the moment — full performance during a research read, or throttled during a compile — costs real time either way.
+Running multiple AI coding sessions, a browser with dozens of tabs, and background build/index processes at once turns a normal desktop into a resource-contention problem that generic Windows power settings don't solve. The wrong profile for the moment - full performance during a research read, or throttled during a compile - costs real time either way.
 
 ## What it does
 
